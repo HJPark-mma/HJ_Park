@@ -60,20 +60,55 @@
           displace local workers, and did they find their way back into work?
           I measure local e-commerce-related expansion with payroll growth
           in seven retail industries whose e-commerce sales are reported
-          separately, and instrument it with a Bartik measure built from
-          2003 industry shares and national e-commerce sales growth in
-          2019–2020.
+          separately in the Annual Retail Trade Survey. Because local
+          payroll growth also responds to local demand and labor-market
+          shocks, I instrument it with a Bartik measure that combines each
+          area's 2003 industry composition with national industry-level
+          e-commerce sales growth in 2019–2020. I run the analysis for
+          two definitions of a local labor market: counties and commuting
+          zones.
         </p>
         <p class="finding">
           A one-percentage-point increase in this payroll growth raised the
           county unemployment rate by 0.088 points in 2019–2020, about 18
-          percent of the median increase, with job losses concentrated in
-          store-based retail. The effect did not persist after 2020. In
-          linked CPS data, 7.9 percent of workers in physical-store
-          occupations moved into e-commerce-related occupations within a
-          year, against 2.7 percent of other workers: short-run
-          displacement followed by reallocation.
+          percent of the median increase, and the commuting-zone estimate
+          points the same way. Employment rose in e-commerce-related
+          industries but fell in other retail, especially store-based
+          industries whose goods can also be bought online. Estimates for
+          the years before 2020 are mostly close to zero, and the increase
+          was not followed by further increases after 2020. Job openings in
+          warehousing, administrative support, and digital services rose in
+          2021–2022, and in linked CPS data 7.9 percent of workers in
+          physical-store occupations moved into e-commerce-related
+          occupations within a year, against 2.7 percent of other workers.
+          The pattern is short-run displacement followed by reallocation.
         </p>
+
+        <figure class="figs">
+          <div class="panel">
+            <p class="panel-title">(a) Counties</p>
+            <p class="panel-note">Administrative units · 1,968 counties</p>
+            <a href="event_county.png" target="_blank" rel="noopener">
+              <img src="event_county.png" alt="Event-study estimates at the county level: the coefficient is about 0.09 for 2020 and close to zero in other years.">
+            </a>
+          </div>
+          <div class="panel">
+            <p class="panel-title">(b) Commuting zones</p>
+            <p class="panel-note">Commuting-based local labor markets · 687 zones</p>
+            <a href="event_cz.png" target="_blank" rel="noopener">
+              <img src="event_cz.png" alt="Event-study estimates at the commuting-zone level: the coefficient is about 0.14 for 2020, negative for 2021, and close to zero in other years.">
+            </a>
+          </div>
+          <figcaption>
+            Effect of e-commerce-related payroll growth on the local
+            unemployment rate, by year. Each point is a 2SLS estimate for
+            the change in the unemployment rate between 2019 and the year
+            shown on the axis; bars are 95 percent confidence intervals.
+            The dashed box marks 2020, the first pandemic year. Both
+            panels show a one-year increase that does not persist.
+          </figcaption>
+        </figure>
+
         <dl class="facts">
           <dt>Method</dt><dd>Shift-share (Bartik) IV, event study, Rotemberg-weight diagnostics</dd>
           <dt>Data</dt><dd>U.S. counties and commuting zones (CBP, LAUS, ARTS); linked CPS and SIPP</dd>
