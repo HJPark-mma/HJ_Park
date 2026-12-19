@@ -1,142 +1,42 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
+  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta property="og:title" content="Hee-Jun Park | Economics">
   <meta property="og:description" content="Ph.D. Candidate in Economics, Yonsei University">
-<meta property="og:image" content="https://hjpark-mma.github.io/HJ_Park/preview.png">
+  <meta property="og:image" content="https://hjpark-mma.github.io/HJ_Park/preview.png">
   <title>Hee-Jun Park | Economics</title>
-  <style>
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      background: #fafaf8;
-      color: #263238;
-      font-family: Georgia, "Times New Roman", serif;
-      line-height: 1.8;
-    }
-    main {
-      max-width: 850px;
-      margin: 70px auto;
-      padding: 0 25px;
-    }
-    header {
-      border-bottom: 2px solid #203e55;
-      padding-bottom: 25px;
-    }
-    h1 {
-      margin-bottom: 5px;
-      color: #203e55;
-      font-size: 42px;
-    }
-    .subtitle { margin: 0; color: #64717b; }
-    .contact { margin: 10px 0 0; color: #64717b; font-size: 14px; font-family: Arial, sans-serif; }
-    .contact a { color: #203e55; text-decoration: none; }
-    .contact a:hover { text-decoration: underline; }
-    nav { margin-top: 22px; }
-    nav a {
-      margin-right: 22px;
-      color: #203e55;
-      text-decoration: none;
-      font-family: Arial, sans-serif;
-      font-size: 14px;
-    }
-    nav a:hover { text-decoration: underline; }
-    section { margin-top: 42px; }
-    h2 {
-      color: #203e55;
-      font-size: 25px;
-      border-bottom: 1px solid #ddd;
-      padding-bottom: 8px;
-    }
-    article { margin-bottom: 25px; }
-    h3 { margin-bottom: 4px; font-size: 18px; }
-    article p { margin-top: 4px; }
-    .label { color: #64717b; font-size: 14px; }
-    .label a { color: #203e55; text-decoration: none; font-family: Arial, sans-serif; }
-    .label a:hover { text-decoration: underline; }
-    footer {
-      margin-top: 60px;
-      padding-top: 18px;
-      border-top: 1px solid #ddd;
-      color: #64717b;
-      font-size: 13px;
-    }
-    @media (max-width: 600px) {
-      main { margin-top: 35px; }
-      h1 { font-size: 34px; }
-    }
-    .header-top {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 28px;
-}
-
-.header-text {
-  flex: 1;
-  min-width: 0;
-}
-
-.profile-photo {
-  width: 130px;
-  height: auto;
-  flex-shrink: 0;
-  border-radius: 6px;
-}
-
-@media (max-width: 600px) {
-  .header-top {
-    align-items: flex-start;
-    gap: 16px;
-  }
-
-  .profile-photo {
-    width: 90px;
-  }
-
-  .header-text h1 {
-    font-size: 28px;
-  }
-}
-  </style>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <main>
     <header>
-  <div class="header-top">
-    <div class="header-text">
-      <h1>Hee-Jun Park</h1>
-      <p class="subtitle">
-        Ph.D. Candidate in Economics | Yonsei University<br>
-        Expected graduation: February 2027
-      </p>
-      <p class="contact">
-        Email: <a href="mailto:bboung@yonsei.ac.kr">bboung@yonsei.ac.kr</a>
-      </p>
-    </div>
+      <div class="header-top">
+        <div class="header-text">
+          <h1>Hee-Jun Park</h1>
+          <p class="subtitle">
+            Ph.D. Candidate in Economics | Yonsei University<br>
+            Expected graduation: February 2027
+          </p>
+          <p class="contact">
+            Email: <a href="mailto:bboung@yonsei.ac.kr">bboung@yonsei.ac.kr</a>
+          </p>
+        </div>
+        <img src="profile.jpg" alt="Portrait of Hee-Jun Park" class="profile-photo">
+      </div>
 
-    <img
-      src="profile.jpg"
-      alt="Portrait of Hee-Jun Park"
-      class="profile-photo"
-    >
-  </div>
+      <nav>
+        <a href="index.html" class="current">Home</a>
+        <a href="research.html">Research</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills &amp; Data</a>
+        <a href="#presentations">Presentations</a>
+        <a href="#experience">Experience</a>
+      </nav>
+    </header>
 
-  <nav>
-    <a href="#about">About</a>
-    <a href="#education">Education</a>
-    <a href="#research">Research</a>
-    <a href="#skills">Skills &amp; Data</a>
-    <a href="#presentations">Presentations</a>
-    <a href="#experience">Experience</a>
-  </nav>
-</header>
-
-       
-
-        <section id="about">
+    <section id="about">
       <h2>About</h2>
       <p>
         I am a Ph.D. candidate in Economics at Yonsei University.
@@ -149,18 +49,65 @@
         <strong>I am on the 2026–27 job market and available
         for interviews.</strong>
       </p>
-        <p class="label">
+      <p class="label">
         Ph.D. Dissertation:
         <a href="박희준_박사학위논문.pdf" target="_blank" rel="noopener">[PDF]</a>
       </p>
     </section>
 
-     <section id="education">
+    <!-- Research overview: titles only. Full summaries live on research.html -->
+    <section id="research">
+      <h2>Research</h2>
+
+      <p class="group-title">Job Market Paper</p>
+      <ul class="paper-list">
+        <li>
+          <a class="title" href="research.html#jmp">E-commerce Expansion and Local Unemployment: Evidence from COVID-19</a>
+          <span class="where">
+            The pandemic e-commerce surge raised local unemployment in 2020,
+            but displaced store workers moved into e-commerce-related jobs
+            and the effect did not persist.
+            <a href="JMP_Hee_Jun_Park.pdf" target="_blank" rel="noopener">[PDF]</a>
+          </span>
+        </li>
+      </ul>
+
+      <p class="group-title">Publications</p>
+      <ul class="paper-list">
+        <li>
+          <a class="title" href="research.html#self-employment" lang="ko">자영업 구조 변화가 지역 노동시장에 미치는 영향: 코로나19 기간을 중심으로</a>
+          <span class="where"><span lang="ko">산업경제연구</span> (Journal of Industrial Economics and Business), 2026</span>
+        </li>
+        <li>
+          <a class="title" href="research.html#contract-manufacturing">Vertically Integrated Contract Manufacturing under Technology Leakage</a>
+          <span class="where">with Sang-Hyun Kim · <span lang="ko">산업조직연구</span> (The Korean Journal of Industrial Organization), 2025</span>
+        </li>
+      </ul>
+
+      <p class="group-title">Working Papers</p>
+      <ul class="paper-list">
+        <li>
+          <a class="title" href="research.html#platform-copying">Platform Copying, Seller Sorting, and Welfare</a>
+          <span class="where">Under review, <em>Journal of Economics</em></span>
+        </li>
+        <li>
+          <a class="title" href="research.html#prior-closures">Prior Business Closures and the Survival of the Next Business: Population Evidence from Korea</a>
+          <span class="where">Under review, <em>Bulletin of Economic Research</em></span>
+        </li>
+        <li>
+          <a class="title" href="research.html#clone-design">How Closely Do Platforms Imitate? Clone Design under Risk Differentiation</a>
+          <span class="where">Revising for resubmission, <span lang="ko">경제분석</span> (<em>Economic Analysis</em>, Bank of Korea)</span>
+        </li>
+      </ul>
+
+      <p class="more"><a href="research.html">Summaries of all papers →</a></p>
+    </section>
+
+    <section id="education">
       <h2>Education</h2>
       <p>
         <strong>Yonsei University</strong><br>
-        Integrated M.A.–Ph.D. Program in Economics,
-        2020–present
+        Integrated M.A.–Ph.D. Program in Economics, 2020–present
       </p>
       <p>
         <strong>Yonsei University</strong><br>
@@ -168,277 +115,171 @@
       </p>
     </section>
 
-    <section id="research">
-  <h2>Research</h2>
-
-    <article>
-    <h3>
-      E-commerce Expansion and Local Unemployment:
-      Evidence from COVID-19
-    </h3>
-    <p class="label">Job Market Paper · Working Paper, December 2026</p>
-    <p class="label"><a href="JMP_Hee_Jun_Park.pdf" target="_blank" rel="noopener">[PDF]</a></p>
-
-    <p>
-      This paper examines how the rapid growth of e-commerce
-      during the COVID-19 period affected local labor markets
-      in the United States. I measure local e-commerce-related
-      expansion with payroll growth in seven retail industries
-      for which e-commerce sales are separately reported in the
-      Annual Retail Trade Survey. To address the endogeneity of
-      local payroll growth, I construct a Bartik instrument that
-      combines local industry shares measured in 2003 with
-      national industry-level e-commerce sales growth from 2019
-      to 2020. The analysis is carried out at both the county
-      and commuting-zone levels.
-    </p>
-
-    <p>
-      The IV estimates show that greater payroll growth in these
-      industries increased local unemployment in 2019–2020, with
-      employment losses concentrated in retail activities closely
-      tied to physical stores. Estimates for later years are close
-      to zero or negative, so the initial increase was not followed
-      by further increases. Linked CPS and SIPP data show that
-      workers initially employed in physical-store-related retail
-      occupations were more likely than other workers to enter
-      e-commerce-related occupations one year later. Overall, the
-      results point to short-run job displacement followed by
-      labor reallocation.
-    </p>
-  </article>
-
-  <article>
-    <h3>
-      Vertically Integrated Contract Manufacturing
-      under Technology Leakage
-    </h3>
-    <p class="label">
-      Published in 산업조직연구, 2025
-    </p>
-    <p class="label"><a href="Vertically Integrated Contract Manufacturing under Technology Leakage.pdf" target="_blank" rel="noopener">[PDF]</a></p>
-    <p>
-      This paper studies how technology-leakage risk shapes
-      competition and organizational choices in contract
-      manufacturing. A vertically integrated manufacturer
-      may use a client's technology to enter the client's
-      product market, creating a potential conflict of
-      interest. Using a two-period model of competition
-      between vertically integrated and independent
-      contract manufacturers, the analysis examines how
-      clients' exposure to leakage affects pricing and
-      equilibrium profits. The results show that differences
-      in leakage risk can differentiate manufacturers and
-      soften price competition. Under the conditions
-      identified in the model, vertical integration can
-      therefore remain profitable despite clients' concerns
-      about technology leakage. The paper highlights how
-      technological risk interacts with market competition
-      to shape firms' incentives to integrate or separate
-      their activities.
-    </p>
-  </article>
-
-  <article>
-    <h3 lang="ko">
-      자영업 구조 변화가 지역 노동시장에 미치는 영향:
-      코로나19 기간을 중심으로
-    </h3>
-    <p class="label">
-      Published in 산업경제연구, 2026
-    </p>
-    <p class="label"><a href="self_employment_local_labor.pdf" target="_blank" rel="noopener">[PDF]</a></p>
-
-    <p>
-      This paper investigates how changes in self-employment
-      during the COVID-19 pandemic affected local labor
-      markets in South Korea. The analysis combines a
-      national time-series approach with a regional
-      empirical design. It revisits earlier vector
-      autoregression evidence using an extended sample
-      covering 2015–2023 and employs a Bartik instrumental
-      variable approach with city-, county-, and
-      district-level data. The regional results indicate
-      that areas with higher self-employment shares in
-      2020 subsequently experienced lower growth in
-      individually insured National Pension subscribers.
-      This outcome captures an aspect of local labor-market
-      adjustment through pension participation, rather
-      than measuring unemployment directly. The findings
-      highlight the vulnerability of regions more dependent
-      on self-employment and connect changes in local
-      economic structure to social insurance coverage
-      during the pandemic.
-    </p>
-  </article>
-</section>
-
     <section id="skills">
-  <h2>Research Skills &amp; Data Experience</h2>
+      <h2>Research Skills &amp; Data Experience</h2>
 
-  <article>
-    <h3>Statistical Programming &amp; Data Management</h3>
-    <p>
-      I use Stata, R, and SQL for empirical research and
-      data analysis. My work covers data cleaning,
-      construction of research variables, panel data
-      assembly, econometric estimation, and the
-      presentation of results through tables and figures.
-      I use SQL to query, aggregate, and combine datasets,
-      alongside Stata and R for statistical analysis.
-    </p>
-  </article>
+      <article>
+        <h3>Statistical Programming &amp; Data Management</h3>
+        <p>
+          I use Stata, R, and SQL for empirical research and
+          data analysis. My work covers data cleaning,
+          construction of research variables, panel data
+          assembly, econometric estimation, and the
+          presentation of results through tables and figures.
+          I use SQL to query, aggregate, and combine datasets,
+          alongside Stata and R for statistical analysis.
+        </p>
+      </article>
 
-  <article>
-    <h3>Econometric Methods</h3>
-    <p>
-      My research applies instrumental variables and
-      two-stage least squares, including shift-share
-      (Bartik) instruments, to study the effects of
-      industry-level changes on local economic outcomes.
-      I have worked with fixed-effects specifications,
-      clustered standard errors, and robustness checks
-      using alternative exposure measures and geographic
-      units. My identification assessments include
-      pre-period falsification tests, comparisons across
-      event windows, Rotemberg-weight diagnostics, and
-      LIML estimation as a robustness check for
-      instrumental-variable results.
-    </p>
-    <p>
-      I also use Poisson pseudo-maximum likelihood (PPML)
-      models for firm-level borrowing-demand estimation
-      and forecasting. This work involves constructing
-      lagged financial indicators, evaluating alternative
-      outcome definitions, treating missing values and
-      outliers, and assessing the sensitivity of
-      aggregate forecasts to modeling assumptions.
-      Additional experience includes vector
-      autoregression (VAR) and linked worker-level
-      analysis of employment transitions.
-    </p>
-  </article>
+      <article>
+        <h3>Econometric Methods</h3>
+        <p>
+          My research applies instrumental variables and
+          two-stage least squares, including shift-share
+          (Bartik) instruments, to study the effects of
+          industry-level changes on local economic outcomes.
+          I have worked with fixed-effects specifications,
+          clustered standard errors, and robustness checks
+          using alternative exposure measures and geographic
+          units. My identification assessments include
+          pre-period falsification tests, comparisons across
+          event windows, Rotemberg-weight diagnostics, and
+          LIML estimation as a robustness check for
+          instrumental-variable results.
+        </p>
+        <p>
+          I also use Poisson pseudo-maximum likelihood (PPML)
+          models for firm-level borrowing-demand estimation
+          and forecasting. This work involves constructing
+          lagged financial indicators, evaluating alternative
+          outcome definitions, treating missing values and
+          outliers, and assessing the sensitivity of
+          aggregate forecasts to modeling assumptions.
+          Additional experience includes stratified Cox
+          proportional hazards models for business-survival
+          analysis on population register data, vector
+          autoregression (VAR), and linked worker-level
+          analysis of employment transitions.
+        </p>
+      </article>
 
-  <article>
-    <h3>Large-Scale Data Experience</h3>
-    <p>
-      I have processed corporate financial text files
-      of approximately 56 GB and 93 GB, using file
-      splitting and partitioned RDS storage to manage
-      large datasets. In one financial-data workflow,
-      I reshaped approximately 43.6 million account-level
-      records into 7.57 million firm–accounting-date
-      observations covering approximately 1.53 million
-      firms. The work included checking identifier
-      consistency, assessing missing values, and
-      constructing financial indicators for analysis.
-      A subsequent borrowing-demand analysis used
-      approximately 3 million observations.
-    </p>
-    <p>
-      My academic research also combines U.S. county-
-      and industry-level data with local economic
-      indicators and linked household survey records.
-      This includes constructing geographic crosswalks,
-      aggregating county data to commuting zones, and
-      examining worker transitions across industries
-      and occupations.
-    </p>
-  </article>
+      <article>
+        <h3>Large-Scale Data Experience</h3>
+        <p>
+          I have processed corporate financial text files
+          of approximately 56 GB and 93 GB, using file
+          splitting and partitioned RDS storage to manage
+          large datasets. In one financial-data workflow,
+          I reshaped approximately 43.6 million account-level
+          records into 7.57 million firm–accounting-date
+          observations covering approximately 1.53 million
+          firms. The work included checking identifier
+          consistency, assessing missing values, and
+          constructing financial indicators for analysis.
+          A subsequent borrowing-demand analysis used
+          approximately 3 million observations.
+        </p>
+        <p>
+          My academic research also combines U.S. county-
+          and industry-level data with local economic
+          indicators and linked household survey records.
+          This includes constructing geographic crosswalks,
+          aggregating county data to commuting zones, and
+          examining worker transitions across industries
+          and occupations.
+        </p>
+      </article>
+    </section>
 
-</section>
+    <section id="presentations">
+      <h2>Conference Presentations</h2>
 
-<section id="presentations">
-  <h2>Conference Presentations</h2>
+      <article>
+        <h3 lang="ko">2026 한국산업조직학회 하계학술대회</h3>
+        <p class="label">August 21, 2026</p>
+        <p>
+          Presented my job market paper, "E-commerce Expansion
+          and Local Unemployment: Evidence from COVID-19."
+          The presentation examined how the growth of
+          e-commerce during the pandemic affected local
+          unemployment in the United States, using a Bartik
+          instrument based on pre-pandemic retail industry
+          composition, and discussed evidence on labor
+          reallocation from physical-store retail to
+          e-commerce-related jobs.
+        </p>
+      </article>
 
-  <article>
-    <h3>2026 한국산업조직학회 하계학술대회</h3>
-    <p class="label">August 21, 2026</p>
-    <p>
-      Presented my job market paper, "E-commerce Expansion
-      and Local Unemployment: Evidence from COVID-19."
-      The presentation examined how the growth of
-      e-commerce during the pandemic affected local
-      unemployment in the United States, using a Bartik
-      instrument based on pre-pandemic retail industry
-      composition, and discussed evidence on labor
-      reallocation from physical-store retail to
-      e-commerce-related jobs.
-    </p>
-  </article>
+      <article>
+        <h3 lang="ko">2026 대학원생 연구발표회 (GSWLE)</h3>
+        <p class="label">July 20, 2026 · Labor Economics</p>
+        <p>
+          Presented research on e-commerce expansion and
+          local unemployment during the COVID-19 pandemic.
+          The presentation covered the construction of
+          local exposure measures, a shift-share
+          instrumental variable strategy, and evidence
+          on labor reallocation from industry-level data
+          and worker employment transitions.
+        </p>
+      </article>
+    </section>
 
-  <article>
-    <h3>2026 대학원생 연구발표회 (GSWLE)</h3>
-    <p class="label">
-      July 20, 2026 · Labor Economics
-    </p>
-    <p>
-      Presented research on e-commerce expansion and
-      local unemployment during the COVID-19 pandemic.
-      The presentation covered the construction of
-      local exposure measures, a shift-share
-      instrumental variable strategy, and evidence
-      on labor reallocation from industry-level data
-      and worker employment transitions.
-    </p>
-  </article>
-</section>
-<section id="experience">
-  <h2>Research Experience</h2>
+    <section id="experience">
+      <h2>Research Experience</h2>
 
-  <article>
-    <h3>Research Assistant</h3>
-    <p class="label">
-      중소벤처기업연구원 (Korea SMEs and Startups Institute)<br>
-      September 9, 2026 – November 30, 2026
-    </p>
+      <article>
+        <h3>Research Assistant</h3>
+        <p class="label">
+          <span lang="ko">중소벤처기업연구원</span> (Korea SMEs and Startups Institute)<br>
+          September 9, 2026 – November 30, 2026
+        </p>
 
-    <p>
-      <strong>Project:</strong>
-      Estimating Technology Credit Guarantee Demand
-      and Assessing Funding Requirements<br>
-      <span class="label">
-        Commissioned by the Korea Technology Finance
-        Corporation (KIBO)
-      </span>
-    </p>
+        <p>
+          <strong>Project:</strong>
+          Estimating Technology Credit Guarantee Demand
+          and Assessing Funding Requirements<br>
+          <span class="label">
+            Commissioned by the Korea Technology Finance
+            Corporation (KIBO)
+          </span>
+        </p>
 
-    <p>
-      I support a commissioned research project on
-      technology credit guarantee demand and the
-      financial resources needed to sustain guarantee
-      provision. The project examines observed,
-      potential, and policy-driven demand, alongside
-      appropriate and sustainable ratios of outstanding
-      guarantees to the institution's capital base.
-    </p>
+        <p>
+          I supported a commissioned research project on
+          technology credit guarantee demand and the
+          financial resources needed to sustain guarantee
+          provision. The project examined observed,
+          potential, and policy-driven demand, alongside
+          appropriate and sustainable ratios of outstanding
+          guarantees to the institution's capital base.
+        </p>
 
-    <p>
-      My work focuses on building and analyzing
-      large-scale firm-level financial datasets in R.
-      Responsibilities include processing raw data,
-      constructing firm-level panels, checking data
-      consistency, and developing financial indicators
-      for borrowing-demand estimation.
-      I apply PPML models to estimate firm-level
-      borrowing demand and produce aggregate forecasts,
-      including projections for 2027.
-    </p>
+        <p>
+          My work focused on building and analyzing
+          large-scale firm-level financial datasets in R.
+          Responsibilities included processing raw data,
+          constructing firm-level panels, checking data
+          consistency, and developing financial indicators
+          for borrowing-demand estimation.
+          I applied PPML models to estimate firm-level
+          borrowing demand and produce aggregate forecasts,
+          including projections for 2027.
+        </p>
 
-    <p>
-      I also compare alternative definitions of
-      borrowing demand, including total borrowing
-      balances and net increases in borrowing,
-      and assess the sensitivity of forecasts to
-      modeling assumptions. I prepare analytical
-      summaries, tables, figures, and methodological
-      documentation to support the project report
-      and discussions of guarantee demand and
-      funding requirements.
-    </p>
-  </article>
-</section>
-
+        <p>
+          I also compared alternative definitions of
+          borrowing demand, including total borrowing
+          balances and net increases in borrowing,
+          and assessed the sensitivity of forecasts to
+          modeling assumptions. I prepared analytical
+          summaries, tables, figures, and methodological
+          documentation to support the project report
+          and discussions of guarantee demand and
+          funding requirements.
+        </p>
+      </article>
+    </section>
 
     <footer>Hee-Jun Park · Economics</footer>
   </main>
